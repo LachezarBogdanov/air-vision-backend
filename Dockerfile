@@ -2,10 +2,10 @@ FROM node:22-alpine
 
 WORKDIR /app
 
-COPY Server/package*.json ./
+COPY package*.json ./
 RUN npm install --omit=dev
 
-COPY Server/src ./src
+COPY src ./src
 
 EXPOSE 4173
 
